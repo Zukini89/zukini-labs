@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Zukini Transport",
+    "category": "Operations",
+    "description": "FTL & LTL freight with on-time delivery and clear communication.",
+    "url": "https://zukinitransport.com",
+    "docs": ""
+  },
+  {
+    "title": "The Zukini Project",
+    "category": "Community",
+    "description": "Journal and community hub. Posts loaded from posts.json.",
+    "url": "https://thezukiniproject.com",
+    "docs": ""
+  },
+  {
+    "title": "Project Zukini",
+    "category": "Playground",
+    "description": "Tiny JS demos and experiments.",
+    "url": "https://projectzukini.com",
+    "docs": ""
+  }
+]

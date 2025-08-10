@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zukini Labs — Brand Hub</title>
+  <meta name="description" content="Zukini Labs is the parent company hub. Explore the Zukini brands and projects." />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <img src="/assets/logo.svg" alt="Zukini Labs" width="28" height="28" />
+        <span class="name">Zukini <strong>Labs</strong></span>
+      </div>
+      <nav class="nav">
+        <button id="themeToggle" class="ghost">Toggle theme</button>
+        <a href="#brands">Brands</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>R&D, operations, and a playful spirit.</h1>
+      <p>The Zukini umbrella brings together transport, community, and experiments. Zukini Labs is the connective tissue.</p>
+      <a class="cta" href="#brands">Explore the brands</a>
+    </div>
+  </section>
+
+  <section id="brands" class="brands">
+    <div class="container">
+      <h2>Brands</h2>
+      <div id="brandGrid" class="grid-3"></div>
+    </div>
+  </section>
+
+  <section id="about" class="band">
+    <div class="container">
+      <h2>About Zukini Labs</h2>
+      <p>We build and connect products that balance reliability with a wink of fun. From freight to forums to tiny JS toys, we like shipping things.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <p class="muted">Wire this to a CRM or shared inbox later.</p>
+      <form id="contactForm">
+        <div class="two-col">
+          <label>Name<input required type="text" name="name" placeholder="Your name"></label>
+          <label>Email<input required type="email" name="email" placeholder="you@company.com"></label>
+        </div>
+        <label>Message<textarea name="message" rows="4" placeholder="How can we help?"></textarea></label>
+        <button type="submit" class="cta">Send</button>
+      </form>
+      <div id="toast" role="status" class="toast hidden">Thanks! Placeholder only — message not sent.</div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <span id="year"></span> Zukini Labs</div>
+      <div class="links">
+        <a href="https://zukinitransport.com" target="_blank" rel="noopener">Transport</a>
+        <a href="https://thezukiniproject.com" target="_blank" rel="noopener">The Zukini Project</a>
+        <a href="https://projectzukini.com" target="_blank" rel="noopener">Project Zukini</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
